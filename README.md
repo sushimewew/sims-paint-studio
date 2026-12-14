@@ -19,6 +19,7 @@ Sims Paint Studio has two parts: a script mod with an Artist's Easel for the gam
 
 - **The Sims 4 on PC**, started at least once
 - **Base game only.** No expansion, game or stuff packs are needed.
+- Tested on game version 1.130.84.1020 (DX11)
 - Windows 10 or 11
 - Python 3.10 or newer from [python.org](https://www.python.org/downloads/) (tick "Add python.exe to PATH" during install)
 - Internet for the first install (it downloads Pillow and pystray)
